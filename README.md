@@ -17,8 +17,8 @@ Create a `.env`:
 PORT=3000
 
 # API URLs
-SHIPMENTLINK_URL=https://ct.shipmentlink.com/servlet/TDB1_CargoTracking.do
-ONE_API_URL=https://ecomm.one-line.com/api/v1/edh/containers/track-and-trace/search
+SHIPMENTLINK_URL=ABC
+ONE_API_URL=YZX
 
 # Browser Configuration
 USER_AGENT=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
